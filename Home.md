@@ -1,6 +1,6 @@
 
 ## Contents
-- [1. Introduction](1. Introduction)
+- [1. Introduction](1.-Introduction)
 - [2. Design Technology](2. Design Technology)
   - [2.1 Heuristic Search Algorithm](2.1 A*)
   - [2.2 Approximate Q Learning](2.2 Approximate Q Learning)
